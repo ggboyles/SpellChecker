@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+
+body {
+  background-color: #c6e1ff;;
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+}
+
+.container {
+  background: white;
+  padding: 30px;
+  width: 350px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+  text-align: center;
+}
+
+#wordInput {
+  width: 200px;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 12px;
+  border-color: black;
+}
+
+#button {
+  background: lightgray;
+  width: 70px;
+  height: 40px;
+  padding: 10px;
+  border-radius: 12px;
+  border-color: black;
+}
+
+ul {
+  list-style-type: none;
+  padding-left: 0;
+}
